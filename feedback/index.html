@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send product feedback or report a problem with the Tea Master iPhone app.">
+  <meta name="theme-color" content="#275c45">
+  <title>Send Feedback — Tea Master</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><span class="brand-mark">T</span>Tea Master</a>
+    <nav aria-label="Main navigation">
+      <a href="../support/">Support</a>
+      <a href="./" aria-current="page">Feedback</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </header>
+  <main class="feedback-main">
+    <header class="legal-header feedback-header">
+      <p class="eyebrow">Tea Master for iPhone</p>
+      <h1>Help us make every brew better.</h1>
+      <p class="legal-summary">Report a problem, request a feature, or tell Polaris Labs what you think. Please do not include passwords, payment information, private tea photographs, or other sensitive personal information.</p>
+    </header>
+
+    <section class="feedback-card" aria-label="Tea Master feedback form">
+      <iframe
+        data-tally-src="https://tally.so/embed/dW4pOz?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+        loading="lazy"
+        width="100%"
+        height="760"
+        frameborder="0"
+        marginheight="0"
+        marginwidth="0"
+        title="Tea Master feedback">
+      </iframe>
+    </section>
+
+    <p class="feedback-privacy">Feedback is processed through Tally on behalf of Polaris Labs. Providing an email address is optional and is only needed if you would like a reply. Read the <a href="../privacy/">Tea Master Privacy Policy</a> for details.</p>
+  </main>
+  <footer class="site-footer"><span>© 2026 Polaris Labs</span><span>Tea Master for iPhone</span></footer>
+  <script>
+    var d=document,w="https://tally.so/widgets/embed.js",v=function(){if(typeof Tally!=="undefined"){Tally.loadEmbeds()}else{document.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})}};
+    if(typeof Tally!=="undefined"){v()}else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w;s.onload=v;s.onerror=v;d.body.appendChild(s)}
+  </script>
+</body>
+</html>
